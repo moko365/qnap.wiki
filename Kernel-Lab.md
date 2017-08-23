@@ -52,3 +52,7 @@ target remote localhost:1234
 b sys_open
 c
 ```
+
+## Next
+
+使用 [Raspberry Pi QEMU](https://github.com/dhruvvyas90/qemu-rpi-kernel)
