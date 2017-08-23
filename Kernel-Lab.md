@@ -54,6 +54,14 @@ b sys_open
 c
 ```
 
+## debug memory errors
+
+```
+watch cdata
+p cdata
+x/4b cdata
+```
+
 ## Next
 
 使用 [Raspberry Pi QEMU](https://github.com/dhruvvyas90/qemu-rpi-kernel)
