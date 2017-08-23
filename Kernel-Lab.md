@@ -38,4 +38,17 @@ set bootargs root=/dev/ram0 rw console=ttyS0,115200 mem=60M ramdisk=16384; bootm
 
 ## gdb
 
-```target remote localhost:1234```
+執行 gdb：
+
+```
+$ cd <path-to-kernel>
+$ /usr/local/arm/bin/arm-linux-gdb ./vmlinux
+```
+
+除錯指令：
+
+```
+target remote localhost:1234
+b sys_open
+c
+```
