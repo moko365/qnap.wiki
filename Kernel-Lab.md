@@ -4,7 +4,7 @@
 
 * https://www.moko365.com/misc/qemu-jk2410-prebuilt.tar.gz
 * https://www.moko365.com/misc/moko365-ldd-pack-3.1.tar.gz
-* https://www.moko365.com/misc/mkimage
+* 安裝 ```mkimage``` 工具 ```$ sudo apt-get install u-boot-tools```
 
 解壓至根目錄 ```/```：
 
