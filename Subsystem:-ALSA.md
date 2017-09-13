@@ -13,3 +13,4 @@
 ## Concepts Highlight
 
 * "extra size" in snd_card_create()
+* ```.trigger```, ```.prepare```, and ```.copy``` can execute in both IRQ and non-IRQ context
