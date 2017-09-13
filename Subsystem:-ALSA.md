@@ -5,6 +5,9 @@
 ## Case Study
 
 * [An I2S PCM ALSA driver for Raspberry Pi](https://github.com/philpoole/snd_pi_i2s)
+* [Patchwork [1/3] rename alloc_pages_exact()](https://patchwork.kernel.org/patch/709491/)
+* [Patchwork [2/3] make new alloc_pages_exact()](https://patchwork.kernel.org/patch/698951/)
+* [Patchwork [3/3] reuse __free_pages_exact() in __alloc_pages_exact()](https://patchwork.kernel.org/patch/698971/)
 
 ## Kernel Hack
 
