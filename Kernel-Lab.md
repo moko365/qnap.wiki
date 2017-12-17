@@ -64,4 +64,5 @@ x/4b cdata
 
 ## Next
 
-使用 [Raspberry Pi QEMU](https://github.com/dhruvvyas90/qemu-rpi-kernel)
+* 使用 [Raspberry Pi QEMU](https://github.com/dhruvvyas90/qemu-rpi-kernel)
+* [Remote Desktop](https://linode.com/docs/applications/remote-desktop/install-vnc-on-ubuntu-16-04/)
